@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Nota: NÃO ignoramos .wav/.mp3 por padrão — áudios de demonstração são parte
+# valiosa do portfólio. Se algum arquivo de áudio for grande (>5-10MB) ou for
+# só um dataset de teste (não uma demo sua), ignore-o manualmente abaixo:
+# ex: datasets/gtzan/
+
